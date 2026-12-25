@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NC E-Vote | Candidate Management</title>
+    <meta name="theme-color" content="#1b7a3d" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header>
+      <a class="brand" href="admin-dashboard.html"
+        ><span class="logo">NC</span> NC E-Vote Admin</a
+      >
+      <input
+        type="checkbox"
+        id="nav-toggle"
+        class="nav-toggle"
+        aria-label="Toggle menu"
+      />
+      <label for="nav-toggle" class="nav-btn">&#9776; Menu</label>
+      <nav aria-label="Main menu">
+        <ul>
+          <li><a href="admin-dashboard.html">Dashboard</a></li>
+          <li><a href="election-management.html">Elections</a></li>
+          <li>
+            <a
+              class="active"
+              aria-current="page"
+              href="candidate-management.html"
+              >Candidates</a
+            >
+          </li>
+          <li><a href="accounts.html">Accounts</a></li>
+          <li><a href="results.html">Results</a></li>
+          <li><a href="index.html">Logout</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <h1>Candidate Management</h1>
+      <p class="subtitle">
+        Candidate registration, approval, and candidate information.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Student ID</th>
+              <th>Position</th>
+              <th>Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="Name">Juan Dela Cruz</td>
+              <td data-label="Student ID">2024-00101</td>
+              <td data-label="Position">President</td>
+              <td data-label="Status">
+                <span class="badge badge-ok">Approved</span>
+              </td>
+              <td data-label="Actions">
+                <a class="btn btn-small btn-outline" href="#">View</a
+                ><a class="btn btn-small btn-danger" href="#">Remove</a>
+              </td>
+            </tr>
+            <tr>
+              <td data-label="Name">Maria Santos</td>
+              <td data-label="Student ID">2024-00102</td>
+              <td data-label="Position">President</td>
+              <td data-label="Status">
+                <span class="badge badge-ok">Approved</span>
+              </td>
+              <td data-label="Actions">
+                <a class="btn btn-small btn-outline" href="#">View</a
+                ><a class="btn btn-small btn-danger" href="#">Remove</a>
+              </td>
+            </tr>
+            <tr>
+              <td data-label="Name">Paolo Reyes</td>
+              <td data-label="Student ID">2024-00103</td>
+              <td data-label="Position">Vice President</td>
+              <td data-label="Status">
+                <span class="badge badge-pending">Pending</span>
+              </td>
+              <td data-label="Actions">
+                <a class="btn btn-small" href="#">Approve</a
+                ><a class="btn btn-small btn-danger" href="#">Reject</a>
+              </td>
+            </tr>
+            <tr>
+              <td data-label="Name">Angela Lim</td>
+              <td data-label="Student ID">2024-00104</td>
+              <td data-label="Position">Vice President</td>
+              <td data-label="Status">
+                <span class="badge badge-pending">Pending</span>
+              </td>
+              <td data-label="Actions">
+                <a class="btn btn-small" href="#">Approve</a
+                ><a class="btn btn-small btn-danger" href="#">Reject</a>
+              </td>
+            </tr>
+            <tr>
+              <td data-label="Name">Kyle Bautista</td>
+              <td data-label="Student ID">2024-00105</td>
+              <td data-label="Position">Secretary</td>
+              <td data-label="Status">
+                <span class="badge badge-ok">Approved</span>
+              </td>
+              <td data-label="Actions">
+                <a class="btn btn-small btn-outline" href="#">View</a
+                ><a class="btn btn-small btn-danger" href="#">Remove</a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+
+    <footer>
+      &copy; 2026 NC E-Vote &bull; Northeastern College &bull; NC COMELEC
+    </footer>
+  </body>
+</html>

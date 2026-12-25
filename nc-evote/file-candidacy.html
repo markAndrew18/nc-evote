@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NC E-Vote | File Candidacy</title>
+    <meta name="theme-color" content="#1b7a3d" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header>
+      <a class="brand" href="student-dashboard.html"
+        ><span class="logo">NC</span> NC E-Vote</a
+      >
+      <input
+        type="checkbox"
+        id="nav-toggle"
+        class="nav-toggle"
+        aria-label="Toggle menu"
+      />
+      <label for="nav-toggle" class="nav-btn">&#9776; Menu</label>
+      <nav aria-label="Main menu">
+        <ul>
+          <li><a href="student-dashboard.html">Dashboard</a></li>
+          <li><a href="candidates.html">Candidates</a></li>
+          <li><a href="voting.html">Vote</a></li>
+          <li><a href="results.html">Results</a></li>
+          <li>
+            <a class="active" aria-current="page" href="file-candidacy.html"
+              >File Candidacy</a
+            >
+          </li>
+          <li><a href="index.html">Logout</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <h1>File Candidacy</h1>
+      <p class="subtitle">
+        Submit your application. NC COMELEC will review and approve it.
+      </p>
+
+      <form
+        class="card form-card wide"
+        action="student-dashboard.html"
+        method="get"
+      >
+        <div class="field">
+          <label for="fullname">Full name</label>
+          <input type="text" id="fullname" name="fullname" required />
+        </div>
+        <div class="field">
+          <label for="studentid">Student ID</label>
+          <input type="text" id="studentid" name="student_id" required />
+        </div>
+        <div class="field">
+          <label for="position">Position</label>
+          <select id="position" name="position" required>
+            <option value="">-- Select position --</option>
+            <option>President</option>
+            <option>Vice President</option>
+            <option>Secretary</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="photo">Photo</label>
+          <input type="file" id="photo" name="photo" accept="image/*" />
+        </div>
+        <div class="field">
+          <label for="platform">Platform</label>
+          <textarea
+            id="platform"
+            name="platform"
+            placeholder="What will you do if elected?"
+            required
+          ></textarea>
+        </div>
+        <button class="btn" type="submit">Submit Application</button>
+      </form>
+    </main>
+
+    <footer>
+      &copy; 2026 NC E-Vote &bull; Northeastern College &bull; NC COMELEC
+    </footer>
+  </body>
+</html>

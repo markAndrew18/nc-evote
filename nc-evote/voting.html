@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NC E-Vote | Voting</title>
+    <meta name="theme-color" content="#1b7a3d" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header>
+      <a class="brand" href="student-dashboard.html"
+        ><span class="logo">NC</span> NC E-Vote</a
+      >
+      <input
+        type="checkbox"
+        id="nav-toggle"
+        class="nav-toggle"
+        aria-label="Toggle menu"
+      />
+      <label for="nav-toggle" class="nav-btn">&#9776; Menu</label>
+      <nav aria-label="Main menu">
+        <ul>
+          <li><a href="student-dashboard.html">Dashboard</a></li>
+          <li><a href="candidates.html">Candidates</a></li>
+          <li>
+            <a class="active" aria-current="page" href="voting.html">Vote</a>
+          </li>
+          <li><a href="results.html">Results</a></li>
+          <li><a href="file-candidacy.html">File Candidacy</a></li>
+          <li><a href="index.html">Logout</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <ol class="steps" aria-label="Voting steps">
+        <li class="done">1. Review candidates</li>
+        <li class="current" aria-current="step">2. Cast your vote</li>
+        <li>3. Confirmation</li>
+      </ol>
+      <h1>Cast Your Vote</h1>
+      <p class="subtitle">Student Council Election 2026&ndash;2027</p>
+      <div class="notice warn">
+        <strong>You can vote only once.</strong> Select one candidate for every
+        position, then review your choices before submitting.
+      </div>
+
+      <form action="vote-success.html" method="get">
+        <fieldset style="border: none" class="ballot-group">
+          <legend><h2>President</h2></legend>
+          <label class="choice">
+            <input
+              type="radio"
+              name="president"
+              value="juan-dela-cruz"
+              required
+            />
+            <span class="choice-box"
+              ><span class="avatar">JD</span
+              ><span
+                ><strong>Juan Dela Cruz</strong
+                ><small>Better student services</small></span
+              ></span
+            >
+          </label>
+          <label class="choice">
+            <input type="radio" name="president" value="maria-santos" />
+            <span class="choice-box"
+              ><span class="avatar">MS</span
+              ><span
+                ><strong>Maria Santos</strong
+                ><small>Stronger student voice</small></span
+              ></span
+            >
+          </label>
+        </fieldset>
+
+        <fieldset style="border: none" class="ballot-group">
+          <legend><h2>Vice President</h2></legend>
+          <label class="choice">
+            <input
+              type="radio"
+              name="vice_president"
+              value="paolo-reyes"
+              required
+            />
+            <span class="choice-box"
+              ><span class="avatar">PR</span
+              ><span
+                ><strong>Paolo Reyes</strong
+                ><small>Support for student organizations</small></span
+              ></span
+            >
+          </label>
+          <label class="choice">
+            <input type="radio" name="vice_president" value="angela-lim" />
+            <span class="choice-box"
+              ><span class="avatar">AL</span
+              ><span
+                ><strong>Angela Lim</strong
+                ><small>Mental health awareness</small></span
+              ></span
+            >
+          </label>
+        </fieldset>
+
+        <fieldset style="border: none" class="ballot-group">
+          <legend><h2>Secretary</h2></legend>
+          <label class="choice">
+            <input
+              type="radio"
+              name="secretary"
+              value="kyle-bautista"
+              required
+            />
+            <span class="choice-box"
+              ><span class="avatar">KB</span
+              ><span
+                ><strong>Kyle Bautista</strong
+                ><small>Transparent reports</small></span
+              ></span
+            >
+          </label>
+        </fieldset>
+
+        <div class="actions ballot-actions">
+          <button class="btn" type="submit">Submit Vote</button>
+          <a class="btn btn-outline" href="student-dashboard.html">Cancel</a>
+        </div>
+      </form>
+    </main>
+
+    <footer>
+      &copy; 2026 NC E-Vote &bull; Northeastern College &bull; NC COMELEC
+    </footer>
+  </body>
+</html>

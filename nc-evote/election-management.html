@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NC E-Vote | Election Management</title>
+    <meta name="theme-color" content="#1b7a3d" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header>
+      <a class="brand" href="admin-dashboard.html"
+        ><span class="logo">NC</span> NC E-Vote Admin</a
+      >
+      <input
+        type="checkbox"
+        id="nav-toggle"
+        class="nav-toggle"
+        aria-label="Toggle menu"
+      />
+      <label for="nav-toggle" class="nav-btn">&#9776; Menu</label>
+      <nav aria-label="Main menu">
+        <ul>
+          <li><a href="admin-dashboard.html">Dashboard</a></li>
+          <li>
+            <a
+              class="active"
+              aria-current="page"
+              href="election-management.html"
+              >Elections</a
+            >
+          </li>
+          <li><a href="candidate-management.html">Candidates</a></li>
+          <li><a href="accounts.html">Accounts</a></li>
+          <li><a href="results.html">Results</a></li>
+          <li><a href="index.html">Logout</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <h1>Election Management</h1>
+      <p class="subtitle">
+        Create and manage elections: name, schedule, positions, and status.
+      </p>
+
+      <h2>Create new election</h2>
+      <form class="card" action="election-management.html" method="get">
+        <div class="grid">
+          <div class="field">
+            <label for="election-name">Election name</label>
+            <input
+              type="text"
+              id="election-name"
+              name="name"
+              placeholder="Student Council Election 2027&ndash;2028"
+              required
+            />
+          </div>
+          <div class="field">
+            <label for="start">Start date</label>
+            <input type="date" id="start" name="start" required />
+          </div>
+          <div class="field">
+            <label for="end">End date</label>
+            <input type="date" id="end" name="end" required />
+          </div>
+        </div>
+        <div class="field">
+          <label for="positions">Positions</label>
+          <input
+            type="text"
+            id="positions"
+            name="positions"
+            placeholder="President, Vice President, Secretary"
+            required
+          />
+          <p class="hint">Separate positions with commas.</p>
+        </div>
+        <button class="btn" type="submit">Create Election</button>
+      </form>
+
+      <h2>All elections</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Election name</th>
+              <th>Schedule</th>
+              <th>Positions</th>
+              <th>Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="Election name">
+                Student Council Election 2026&ndash;2027
+              </td>
+              <td data-label="Schedule">Dec 15 &ndash; Dec 22, 2026</td>
+              <td data-label="Positions">
+                President, Vice President, Secretary
+              </td>
+              <td data-label="Status">
+                <span class="badge badge-open">Open</span>
+              </td>
+              <td data-label="Actions">
+                <a class="btn btn-small btn-danger" href="#">Close voting</a>
+              </td>
+            </tr>
+            <tr>
+              <td data-label="Election name">
+                Student Council Election 2025&ndash;2026
+              </td>
+              <td data-label="Schedule">Dec 10 &ndash; Dec 17, 2025</td>
+              <td data-label="Positions">President, Vice President</td>
+              <td data-label="Status">
+                <span class="badge badge-closed">Closed</span>
+              </td>
+              <td data-label="Actions">
+                <a class="btn btn-small btn-outline" href="results.html"
+                  >Results</a
+                >
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+
+    <footer>
+      &copy; 2026 NC E-Vote &bull; Northeastern College &bull; NC COMELEC
+    </footer>
+  </body>
+</html>

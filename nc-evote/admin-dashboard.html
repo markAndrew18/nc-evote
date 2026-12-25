@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NC E-Vote | Admin Dashboard</title>
+    <meta name="theme-color" content="#1b7a3d" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header>
+      <a class="brand" href="admin-dashboard.html"
+        ><span class="logo">NC</span> NC E-Vote Admin</a
+      >
+      <input
+        type="checkbox"
+        id="nav-toggle"
+        class="nav-toggle"
+        aria-label="Toggle menu"
+      />
+      <label for="nav-toggle" class="nav-btn">&#9776; Menu</label>
+      <nav aria-label="Main menu">
+        <ul>
+          <li>
+            <a class="active" aria-current="page" href="admin-dashboard.html"
+              >Dashboard</a
+            >
+          </li>
+          <li><a href="election-management.html">Elections</a></li>
+          <li><a href="candidate-management.html">Candidates</a></li>
+          <li><a href="accounts.html">Accounts</a></li>
+          <li><a href="results.html">Results</a></li>
+          <li><a href="index.html">Logout</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <h1>Admin Dashboard</h1>
+      <p class="subtitle">
+        NC COMELEC control panel: manage elections, candidates, and student
+        accounts.
+      </p>
+
+      <div class="grid">
+        <div class="card stat">
+          <div class="num">400</div>
+          <p>Registered students</p>
+        </div>
+        <div class="card stat">
+          <div class="num">320</div>
+          <p>Votes cast</p>
+        </div>
+        <div class="card stat">
+          <div class="num">5</div>
+          <p>Pending candidacies</p>
+        </div>
+        <div class="card stat">
+          <div class="num">1</div>
+          <p>Active election</p>
+        </div>
+      </div>
+
+      <h2>Manage</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Election management</h3>
+          <p>
+            Create elections, set the schedule and positions, and open or close
+            voting.
+          </p>
+          <a class="btn" href="election-management.html">Manage elections</a>
+        </div>
+        <div class="card">
+          <h3>Candidate management</h3>
+          <p>
+            Review candidacy applications, approve or reject, and edit candidate
+            information.
+          </p>
+          <a class="btn" href="candidate-management.html">Manage candidates</a>
+        </div>
+        <div class="card">
+          <h3>Student accounts</h3>
+          <p>Create and manage student accounts so they can log in and vote.</p>
+          <a class="btn" href="accounts.html">Manage accounts</a>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      &copy; 2026 NC E-Vote &bull; Northeastern College &bull; NC COMELEC
+    </footer>
+  </body>
+</html>

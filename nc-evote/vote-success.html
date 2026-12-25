@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#1b7a3d" />
+    <title>NC E-Vote | Vote Submitted</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header>
+      <a class="brand" href="student-dashboard.html"
+        ><span class="logo">NC</span> NC E-Vote</a
+      >
+      <input
+        type="checkbox"
+        id="nav-toggle"
+        class="nav-toggle"
+        aria-label="Toggle menu"
+      />
+      <label for="nav-toggle" class="nav-btn">&#9776; Menu</label>
+      <nav aria-label="Main menu">
+        <ul>
+          <li><a href="student-dashboard.html">Dashboard</a></li>
+          <li><a href="candidates.html">Candidates</a></li>
+          <li><a href="voting.html">Vote</a></li>
+          <li><a href="results.html">Results</a></li>
+          <li><a href="file-candidacy.html">File Candidacy</a></li>
+          <li><a href="index.html">Logout</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <ol class="steps" aria-label="Voting steps">
+        <li class="done">1. Review candidates</li>
+        <li class="done">2. Cast your vote</li>
+        <li class="current" aria-current="step">3. Confirmation</li>
+      </ol>
+
+      <div class="card success">
+        <div class="check" aria-hidden="true">&#10003;</div>
+        <h1>Thank you for voting!</h1>
+        <p class="subtitle">
+          Your vote for the Student Council Election 2026&ndash;2027 has been
+          submitted. You cannot vote again in this election.
+        </p>
+        <div class="notice">
+          Your choices are private. Only the final results will be shown.
+        </div>
+        <div class="actions">
+          <a class="btn" href="results.html">View results</a>
+          <a class="btn btn-outline" href="student-dashboard.html"
+            >Back to dashboard</a
+          >
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      &copy; 2026 NC E-Vote &bull; Northeastern College &bull; NC COMELEC
+    </footer>
+  </body>
+</html>

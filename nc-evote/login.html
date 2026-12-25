@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NC E-Vote | Login</title>
+    <meta name="theme-color" content="#1b7a3d" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header>
+      <a class="brand" href="index.html"
+        ><span class="logo">NC</span> NC E-Vote</a
+      >
+      <input
+        type="checkbox"
+        id="nav-toggle"
+        class="nav-toggle"
+        aria-label="Toggle menu"
+      />
+      <label for="nav-toggle" class="nav-btn">&#9776; Menu</label>
+      <nav aria-label="Main menu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li>
+            <a class="active" aria-current="page" href="login.html">Log in</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <h1>Log in</h1>
+      <p class="subtitle">Choose your role, then enter your account details.</p>
+
+      <div class="form-card tabs" style="margin: 0">
+        <input type="radio" name="role" id="role-student" checked />
+        <input type="radio" name="role" id="role-admin" />
+
+        <div class="tab-labels">
+          <label for="role-student">Student</label>
+          <label for="role-admin">NC COMELEC Officer</label>
+        </div>
+
+        <!-- Student login -->
+        <form
+          class="tab-panel"
+          id="panel-student"
+          action="student-dashboard.html"
+          method="get"
+        >
+          <div class="field">
+            <label for="student-id">Student ID</label>
+            <input
+              type="text"
+              id="student-id"
+              name="student_id"
+              autocomplete="username"
+              placeholder="e.g. 2024-00123"
+              required
+            />
+          </div>
+          <div class="field">
+            <label for="student-pass">Password</label>
+            <input
+              type="password"
+              id="student-pass"
+              name="password"
+              autocomplete="current-password"
+              required
+            />
+          </div>
+          <button class="btn" type="submit">Log in as student</button>
+        </form>
+
+        <!-- Admin login -->
+        <form
+          class="tab-panel"
+          id="panel-admin"
+          action="admin-dashboard.html"
+          method="get"
+        >
+          <div class="field">
+            <label for="admin-id">Officer ID</label>
+            <input
+              type="text"
+              id="admin-id"
+              name="officer_id"
+              placeholder="e.g. COMELEC-001"
+              required
+            />
+          </div>
+          <div class="field">
+            <label for="admin-pass">Password</label>
+            <input
+              type="password"
+              id="admin-pass"
+              name="password"
+              autocomplete="current-password"
+              required
+            />
+          </div>
+          <button class="btn" type="submit">Log in as officer</button>
+        </form>
+      </div>
+
+      <p class="hint" style="margin-top: 14px">
+        Forgot your password? Contact the NC COMELEC office. Accounts are
+        created by the admin.
+      </p>
+    </main>
+
+    <footer>
+      &copy; 2026 NC E-Vote &bull; Northeastern College &bull; NC COMELEC
+    </footer>
+  </body>
+</html>
